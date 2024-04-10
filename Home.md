@@ -28,3 +28,11 @@ Kakao Login API
 
 **Tool**
 Visual Studio Code, MySQL Workbench CE 8.0, Slack
+
+<!-- 임시 이동
+## ERD구조
+<img src="./스크린샷/erd.png" />
+
+## 시스템 아키텍처
+<img src="./스크린샷/아키텍처.png" />
+-->
