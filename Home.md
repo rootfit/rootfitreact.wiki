@@ -9,10 +9,11 @@
 ### 목차
 1. [프로젝트 소개](#프로젝트-소개)
 2. [주요 기능](#주요-기능)
-4. [시스템 아키텍처](#시스템-아키텍처)
-5. [ERD 구조](#ERD-구조)
-3. [기술 스택](#기술-스택)
-6. [참여한 사람들](#참여한-사람들)
+3. [시스템 아키텍처](#시스템-아키텍처)
+4. [ERD 구조](#ERD-구조)
+5. [기술 스택](#기술-스택)
+6. [리뷰](#리뷰)
+7. [참여한 사람들](#참여한-사람들)
 
 ***
 
@@ -22,7 +23,7 @@
   * 뿌리부터 건강한 몸 이라는 뜻을 가졌으며, 사용자들이 건강한 삶으로 나아가는 것을 도와드리겠다는 포부가 담겨있습니다.
 
 <p align="center">
-  <img src="https://github.com/rootfit/rootfitreact/blob/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/root+fit.png?raw=true" width="40%" height="40%"/>
+  <img src="https://github.com/rootfit/rootfitreact/blob/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/root+fit.png?raw=true" width="60%" height="60%"/>
 </p>
 
 * **개발 기간**
@@ -30,7 +31,7 @@
   * 2024.01.12 ~ 2024.02.19 (총 5주)
 
   <p align="center">
-    <img src="https://github.com/rootfit/rootfitreact/blob/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/wbs.png?raw=trueraw=true" width="60%" height="60%"/>
+    <img src="https://github.com/rootfit/rootfitreact/blob/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/wbs.png?raw=trueraw=true" width="80%" height="80%"/>
   </p>
 
 * **개발 인원**
@@ -48,14 +49,14 @@
 
 ### 시스템 아키텍처
 <p align="center">
-  <img src="https://github.com/rootfit/rootfitreact/blob/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98.png?raw=true" width="80%" height="80%"/>
+  <img src="https://github.com/rootfit/rootfitreact/blob/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98.png?raw=true" width="90%" height="90%"/>
 </p>
 
 ***
 
 ### ERD구조
 <p align="center">
-  <img src="https://github.com/rootfit/rootfitreact/blob/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/erd.png?raw=true" width="70%" height="70%" />
+  <img src="https://github.com/rootfit/rootfitreact/blob/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/erd.png?raw=true" width="90%" height="90%" />
 </p>
 
 ***
@@ -82,6 +83,11 @@
   * MySQL Workbench CE 8.0
   * Slack
   * Google Drive
+
+***
+
+### 리뷰
+
 
 ***
 
