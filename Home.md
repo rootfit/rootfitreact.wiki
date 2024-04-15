@@ -63,17 +63,17 @@
 
 ### 기술 스택
 * **Front-end**
-  * React.js
-  * HTML5
-  * CSS3
-  * JavaScript
-  * Bootstrap
+  * [React.js](https://react.dev/)
+  * [HTML5](https://developer.mozilla.org/ko/docs/Learn/HTML/Introduction_to_HTML/Getting_started)
+  * [CSS3](https://developer.mozilla.org/ko/docs/Learn/CSS)
+  * [JavaScript](https://developer.mozilla.org/ko/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
+  * [Bootstrap](https://getbootstrap.com/)
   * [nivo](https://nivo.rocks/)
 
 * **Back-end**
-  * Express.js
-  * Node.js
-  * MySQL
+  * [Express.js](https://expressjs.com/)
+  * [Node.js](https://nodejs.org/en)
+  * [MySQL](https://www.mysql.com/)
 
 * **API**
   * [Kakao Login API](https://developers.kakao.com/docs/latest/ko/kakaologin/rest-api)
@@ -92,11 +92,11 @@
 ***
 
 ### 참여한 사람들
-- 강민서 👉 [회원가입](#)
-- 권보경 👉 [헬스리스트](#), 팀장
-- 박종섭 👉 [쇼핑몰](#)
-- 신혜인 👉 [게시판](#)
-- 이지은 👉 [헬스리스트](#)
-- 최지성 👉 [게시판](#)
+- 강민서 👉 [회원가입](https://github.com/rootfit/rootfitreact/wiki/%EA%B8%B0%EB%8A%A5-%E2%80%90-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+- 권보경 👉 [헬스리스트](https://github.com/rootfit/rootfitreact/wiki/%EA%B8%B0%EB%8A%A5-%E2%80%90-%ED%97%AC%EC%8A%A4%EB%A6%AC%EC%8A%A4%ED%8A%B8), 팀장
+- 박종섭 👉 [쇼핑몰](https://github.com/rootfit/rootfitreact/wiki/%EA%B8%B0%EB%8A%A5-%E2%80%90-%EC%87%BC%ED%95%91%EB%AA%B0)
+- 신혜인 👉 [게시판](https://github.com/rootfit/rootfitreact/wiki/%EA%B8%B0%EB%8A%A5-%E2%80%90-%EA%B2%8C%EC%8B%9C%ED%8C%90)
+- 이지은 👉 [헬스리스트](https://github.com/rootfit/rootfitreact/wiki/%EA%B8%B0%EB%8A%A5-%E2%80%90-%ED%97%AC%EC%8A%A4%EB%A6%AC%EC%8A%A4%ED%8A%B8)
+- 최지성 👉 [게시판](https://github.com/rootfit/rootfitreact/wiki/%EA%B8%B0%EB%8A%A5-%E2%80%90-%EA%B2%8C%EC%8B%9C%ED%8C%90)
 
 ***
